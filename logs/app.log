@@ -1,0 +1,16 @@
+2026-03-19 20:28:58 INFO  [main] c.l.l.LoggingDemoApplication - Starting LoggingDemoApplication using Java 17.0.17 with PID 13056 (/home/ajay/Desktop/logging-demo/target/classes started by ajay in /home/ajay/Desktop/logging-demo)
+2026-03-19 20:28:58 INFO  [main] c.l.l.LoggingDemoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-19 20:28:59 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-19 20:28:59 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-19 20:28:59 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-19 20:28:59 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-19 20:28:59 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 338 ms
+2026-03-19 20:28:59 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-19 20:28:59 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-19 20:28:59 INFO  [main] c.l.l.LoggingDemoApplication - Started LoggingDemoApplication in 0.741 seconds (process running for 0.885)
+2026-03-19 20:29:04 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-19 20:29:04 INFO  [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-19 20:29:04 INFO  [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-03-19 20:29:04 INFO  [http-nio-8080-exec-2] c.l.l.controller.HelloController - Incoming POST /log-user payload: {"age":25,"email":"ajay@example.com","name":"Ajay"}
+2026-03-19 20:30:45 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-19 20:30:45 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
